@@ -1,0 +1,14 @@
+{
+  "name": "ums-attendance",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "checkin": "node attendance.js checkin",
+    "checkout": "node attendance.js checkout",
+    "record": "playwright codegen https://ums.lpu.in/lpuums/"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.48.0"
+  }
+}

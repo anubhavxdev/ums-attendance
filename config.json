@@ -1,0 +1,33 @@
+{
+  "homeUrl": "https://ums.lpu.in/lpuums/StudentDashboard.aspx",
+  "loginUrl": "https://ums.lpu.in/lpuums/",
+  "retries": 2,
+
+  "geolocation": null,
+
+  "loggedInMarker": ["text=Logout", "text=Log Out", "a[href*='Logout' i]"],
+  "captchaMarker": ["img[src*='captcha' i]", "input[name*='captcha' i]"],
+
+  "loginSteps": [
+    { "fill": ["input[name*='txtU' i]", "input[id*='User' i]", "input[type='text']"], "value": "${UMS_USER}" },
+    { "press": "Tab" },
+    { "wait": 1000 },
+    { "fill": ["input[type='password']"], "value": "${UMS_PASS}" },
+    { "click": ["input[id*='Login' i]", "input[type='submit']", "button[type='submit']", "text=Login"] }
+  ],
+
+  "checkin": [
+    { "click": ["text=OJT Attendance", "text=OJT"] },
+    { "click": ["text=Check In", "text=Check-In", "input[value*='Check In' i]"] }
+  ],
+
+  "checkout": [
+    { "click": ["text=OJT Attendance", "text=OJT"] },
+    { "click": ["text=Check Out", "text=Check-Out", "input[value*='Check Out' i]"] }
+  ],
+
+  "successMarker": {
+    "checkin": [],
+    "checkout": []
+  }
+}
